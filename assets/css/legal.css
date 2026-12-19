@@ -1,0 +1,16 @@
+/* Terms and Privacy pages */
+.legal{padding:7rem 0 4rem}
+.legal .doc{max-width:46rem;margin:0 auto;padding:0 1.2rem}
+.legal h1{font:400 clamp(2.4rem,7vw,3.6rem)/1.02 'Instrument Serif',Georgia,serif;margin-bottom:.4rem}
+.legal h1 em{color:var(--coral2,#ff9aa3)}
+.legal .upd{opacity:.65;font-size:.92rem;margin-bottom:1.6rem}
+.legal .lead{font-size:1.08rem;line-height:1.6;opacity:.9;margin-bottom:1.6rem}
+.legal h2{font:600 1.25rem/1.25 'Manrope',system-ui,sans-serif;margin:2rem 0 .6rem}
+.legal p,.legal li{line-height:1.65;opacity:.92}
+.legal p{margin:.5rem 0}
+.legal ul{margin:.4rem 0 .6rem 1.2rem;padding:0}
+.legal li{margin:.3rem 0}
+.legal a{color:var(--coral2,#ff9aa3);text-decoration:underline}
+.legal .box{margin:1.4rem 0;padding:1rem 1.1rem;border-radius:1rem;background:rgba(127,127,127,.12);border:1px solid rgba(127,127,127,.22)}
+.lfoot .lnk{display:inline-flex;gap:1rem;flex-wrap:wrap}
+.lfoot .lnk a{opacity:.85;text-decoration:underline}

@@ -1,0 +1,78 @@
+/* MedicsConnect home page extras: highlights strip + feature bento (replaces the old phone mockups). */
+.strip{padding:.2rem 0 0}
+.strip__in{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;padding:0 1rem}
+.strip__in span{display:flex;align-items:center;gap:.55rem;padding:.7rem .8rem;border-radius:16px;background:var(--glass);border:1px solid var(--edge);font-weight:700;font-size:.82rem;color:var(--ink2);backdrop-filter:var(--blur)}
+.strip__in i{color:rgb(var(--gB));font-size:1rem}
+
+.bento{display:grid;grid-template-columns:1fr;gap:.9rem;margin-top:1.4rem}
+.bx{display:grid;gap:1rem;align-content:space-between;padding:1.25rem;min-height:15rem;overflow:hidden}
+.bx h3{font-size:1.25rem;margin-bottom:.3rem}
+.bx p{color:var(--ink2);font-size:.92rem;line-height:1.5}
+.mock{display:flex;align-items:center;gap:1rem}
+
+/* match ring */
+.mock--match{justify-content:space-between;gap:1.1rem;flex-wrap:wrap}
+.mring{--p:90;width:6.4rem;height:6.4rem;border-radius:50%;display:grid;place-content:center;text-align:center;flex:none;
+  background:radial-gradient(closest-side,#10131d 76%,transparent 78%),conic-gradient(rgb(var(--gA)) calc(var(--p)*1%),rgba(255,255,255,.12) 0);
+  box-shadow:0 0 28px -6px rgba(var(--gA),.6),0 0 40px -10px rgba(var(--gB),.5)}
+.mring b{font:700 1.6rem/1 var(--f-head,serif)}.mring small{font-size:.7rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.1em}
+.mock__who_unused{display:flex;align-items:center;gap:.8rem;flex:1;min-width:12rem}
+.av{width:2.6rem;height:2.6rem;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;border:2px solid rgba(255,255,255,.25);flex:none}
+.av.a1{background:linear-gradient(135deg,#ff5d7d,#d2ac66)}.av.a2{background:linear-gradient(135deg,#29e0c8,#3b5bdb);margin-left:-1.1rem}
+.mock__who b{font-size:.88rem}
+.mchips{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.4rem}
+.mchips span{padding:.2rem .6rem;border-radius:99px;background:rgba(255,255,255,.1);font-size:.72rem;color:var(--ink2);border:1px solid rgba(255,255,255,.1)}
+
+/* chat bubbles */
+.mock--chat{flex-direction:column;align-items:stretch;gap:.5rem}
+.bub{max-width:80%;padding:.55rem .85rem;border-radius:18px;font-size:.85rem;line-height:1.3}
+.bub.in{background:rgba(255,255,255,.12);border-bottom-left-radius:6px;align-self:flex-start}
+.bub.out{background:linear-gradient(135deg,#f0617c,#ff8f98);color:#fff;border-bottom-right-radius:6px;align-self:flex-end;box-shadow:0 8px 20px -8px rgba(var(--gA),.7)}
+.typing{display:flex;gap:.28rem;padding:.7rem .9rem}.typing i{width:.4rem;height:.4rem;border-radius:50%;background:var(--ink2);animation:hmDot 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes hmDot{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+
+/* verified tick */
+.mock--tick{gap:1rem}
+.tickbadge{width:4.2rem;height:4.2rem;border-radius:50%;display:grid;place-items:center;font-size:2.1rem;color:#4aa8ff;background:rgba(74,168,255,.14);border:1px solid rgba(74,168,255,.45);box-shadow:0 0 30px -6px rgba(74,168,255,.7);flex:none}
+.tickline{flex:1;display:grid;gap:.5rem}.tickline span{height:.55rem;border-radius:99px;background:rgba(255,255,255,.12)}.tickline span:last-child{width:62%}
+
+/* coins */
+.mock--coins{gap:.8rem;color:var(--ink2)}
+.coin{width:3.4rem;height:3.4rem;border-radius:50%;display:grid;place-items:center;font:800 1.2rem var(--f-body,sans-serif);color:#3a2a06;background:radial-gradient(circle at 30% 25%,#fff3c4,#e8b94f 60%,#b8862b);box-shadow:0 0 26px -4px rgba(210,172,102,.8)}
+.coinpack{padding:.55rem .9rem;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid var(--edge);font-weight:700;font-size:.88rem;color:var(--ink)}
+
+/* languages */
+.mock--lang{flex-wrap:wrap;gap:.4rem}
+.mock--lang span{padding:.35rem .75rem;border-radius:99px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);font-size:.8rem;color:var(--ink2)}
+.mock--lang span:nth-child(3n+1){border-color:rgba(var(--gA),.5)}.mock--lang span:nth-child(3n+2){border-color:rgba(var(--gB),.5)}
+
+@media (min-width:640px){
+  .strip__in{grid-template-columns:repeat(4,1fr);max-width:62rem;margin:0 auto}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .bx--wide{grid-column:span 2}
+}
+@media (prefers-reduced-motion:reduce){.typing i{animation:none}}
+
+/* richer mocks that fill the cards */
+.bx{min-height:0}
+.minis{display:grid;gap:.5rem;flex:1;min-width:13rem}
+.mini{display:flex;align-items:center;gap:.7rem;padding:.6rem .75rem;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.mini .av{width:2.3rem;height:2.3rem;margin:0;font-size:.9rem}
+.mini b{display:block;font-size:.88rem}.mini small{display:block;color:var(--ink3);font-size:.74rem}
+.mini div{flex:1;min-width:0}.mini em{font:700 .9rem var(--f-body,sans-serif);font-style:normal;color:rgb(var(--gB))}
+.av.a3{background:linear-gradient(135deg,#d2ac66,#ff5d7d)}
+.mock--match{flex-wrap:wrap}
+.checks{list-style:none;display:grid;gap:.55rem;flex:1}
+.checks li{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--ink2)}
+.checks i{width:1.35rem;height:1.35rem;border-radius:50%;display:grid;place-items:center;font-size:.65rem;color:#06241a;background:rgb(var(--gB));flex:none;box-shadow:0 0 14px -2px rgba(var(--gB),.7)}
+.mock--coins{flex-wrap:wrap;gap:.7rem}
+.pack{display:flex;align-items:center;gap:.7rem;flex:1;min-width:13rem;padding:.7rem .85rem;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.pack b{display:block;font-size:.9rem;color:var(--ink)}.pack small{display:block;color:var(--ink3);font-size:.74rem}
+.pack>i{color:var(--ink3);font-size:.8rem}
+.coinpack{display:none}
+@media (min-width:640px){
+  .bx--wide{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:1.6rem}
+  .bx--wide .mock{align-self:center}
+  .bx:not(.bx--wide){min-height:17rem}
+}

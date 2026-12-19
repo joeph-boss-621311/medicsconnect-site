@@ -1,0 +1,10 @@
+/* Help and support: conversation bubbles and list rows (works on the dark member app and the light admin area) */
+.sup-thread{display:flex;flex-direction:column;gap:.7rem;padding:1rem}
+.sbub{max-width:86%;padding:.7rem .9rem;border-radius:1.1rem;line-height:1.45;word-break:break-word}
+.sbub small{display:block;margin-top:.35rem;font-size:.74rem;opacity:.7}
+.sbub.mine{align-self:flex-end;background:linear-gradient(135deg,#ff6a55,#ff8a73);color:#fff;border-bottom-right-radius:.35rem}
+.sbub.other{align-self:flex-start;background:rgba(127,127,127,.16);border:1px solid rgba(127,127,127,.22);border-bottom-left-radius:.35rem}
+.sup-li{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:inherit}
+.sup-snip{margin-top:.25rem;opacity:.75;font-size:.9rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sup-dot{display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:#ff6a55;margin-right:.45rem;vertical-align:middle}
+#supportform textarea,#supportreply textarea{width:100%;min-height:6rem;resize:vertical}

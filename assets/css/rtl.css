@@ -1,0 +1,38 @@
+/* Language-specific type, switcher UI and right-to-left (Arabic) overrides. */
+html.i18n-wait body{opacity:0}
+html body{transition:opacity .2s}
+html[lang=ar]{--f-head:'Noto Sans Arabic','Fraunces',serif;--f-body:'Noto Sans Arabic','Manrope',sans-serif}
+html[lang=hi]{--f-head:'Noto Sans Devanagari','Fraunces',serif;--f-body:'Noto Sans Devanagari','Manrope',sans-serif}
+html[lang=zh]{--f-head:'Noto Sans SC','Fraunces',serif;--f-body:'Noto Sans SC','Manrope',sans-serif}
+html[lang=ar] body,html[lang=hi] body,html[lang=zh] body{font-family:var(--f-body)}
+html[lang=ar] em,html[lang=hi] em,html[lang=zh] em,html[lang=ar] body.land em,html[lang=hi] body.land em,html[lang=zh] body.land em{font-style:normal;font-family:inherit;font-weight:800}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3,html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:1.25;font-weight:700}
+html[lang=ar] .k,html[lang=hi] .k,html[lang=zh] .k,html[lang=ar] .sech,html[lang=ar] small{letter-spacing:0;text-transform:none}
+
+/* switcher button + sheet */
+.langbtn{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .75rem;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);color:inherit;font-weight:800;font-size:.76rem;backdrop-filter:blur(14px);cursor:pointer}.langbtn:hover{background:rgba(255,255,255,.2)}.langbtn i{color:var(--coral2,#ff9aa3)}
+.apptop .langbtn{margin-inline-start:auto;margin-inline-end:.5rem}
+.apptop{gap:0}
+.langgrid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.langgrid button{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.9rem 1rem;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#fff;font-weight:700;font-size:.98rem;text-align:start}
+.langgrid button.on{background:linear-gradient(135deg,rgba(240,97,124,.85),rgba(255,154,163,.7));border-color:transparent}
+.langsheet .sheet__bg{opacity:1}
+
+/* RTL */
+[dir=rtl] .inp>i{left:auto;right:1rem}
+[dir=rtl] .authcard .inp input{padding-left:2.8rem;padding-right:2.7rem}
+[dir=rtl] .eye{right:auto;left:.5rem}
+[dir=rtl] input[type=email],[dir=rtl] input[type=password],[dir=rtl] input[type=tel],[dir=rtl] input[type=number],[dir=rtl] input[type=date]{direction:ltr;text-align:right}
+[dir=rtl] .fa-chevron-left,[dir=rtl] .fa-chevron-right,[dir=rtl] .fa-paper-plane,[dir=rtl] .fa-arrow-left,[dir=rtl] .fa-right-from-bracket{transform:scaleX(-1)}
+[dir=rtl] .prof__hero>.iconbtn{left:auto;right:1rem}[dir=rtl] .prof__hero>.menu{right:auto;left:1rem}
+[dir=rtl] .menu .pop{right:auto;left:0;text-align:right}[dir=rtl] .menu .pop button{text-align:right}
+[dir=rtl] .b.me{border-bottom-right-radius:22px;border-bottom-left-radius:8px}[dir=rtl] .b.them{border-bottom-left-radius:22px;border-bottom-right-radius:8px}
+[dir=rtl] .b time{text-align:left}
+[dir=rtl] .fchip--a{right:auto;left:.8rem}[dir=rtl] .fchip--b{left:auto;right:.8rem}
+[dir=rtl] .stepcard .num{right:auto;left:1.1rem}
+[dir=rtl] .lrow,[dir=rtl] .gcard.li,[dir=rtl] .crow{text-align:right}
+[dir=rtl] .pctring{direction:ltr}
+[dir=rtl] .dcard__info,[dir=rtl] .prof__id{text-align:right}
+[dir=rtl] .tab .dot{right:auto;left:22%}
+[dir=rtl] .hero2__in{justify-items:start}
+@media(min-width:820px){[dir=rtl] .fchip--a{right:auto;left:10%}[dir=rtl] .fchip--b{right:auto;left:22%}}
