@@ -1,0 +1,2 @@
+/* Public connection details. The anon key is MEANT to be public (it only allows what the database rules allow). Never put the service_role key here. */
+window.MCCFG = { url: 'https://ycsyiphixrkwefezizoy.supabase.co', key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inljc3lpcGhpeHJrd2VmZXppem95Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUxMzI3MDAsImV4cCI6MjExMDcwODcwMH0.JxMhyUHdbhuEtrXLd2PP1nCYXWELtxUCeS6Nr2h6byw', brand: 'MedicsConnect' };
